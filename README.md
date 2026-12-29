@@ -32,11 +32,5 @@ RedFlag is a SQL-based fraud detection project that analyses transaction data to
 - SQL file containing the fraud detection queries.
 - Screenshots folder containing query outputs and database overview.
 
-## How to Run
-1. Import the transaction dataset into MySQL.
-2. Open the SQL project file in MySQL Workbench.
-3. Select and execute each fraud detection query.
-4. Review the output to identify potentially suspicious transactions.
-
 ## Conclusion
 This project uses SQL queries to identify different patterns of potentially suspicious transaction activity and demonstrates how SQL can be used for basic fraud analysis.
